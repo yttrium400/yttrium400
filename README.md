@@ -1,16 +1,15 @@
-## Hi there 👋
+### Swastik
 
-<!--
-**yttrium400/yttrium400** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder building [Ventriko](https://ventriko.com). I ship open source tools when something annoys me enough.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I've built:**
+
+[reducethemtokens](https://github.com/yttrium400/reducethemtokens) - stops AI coding agents from re-reading your codebase every session
+[anthracite-browser](https://github.com/yttrium400/anthracite-browser) - a browser built for AI agents
+
+
+**Find me:** 
+[swastiklohchab.com](https://swastiklohchab.com)
+[X](https://x.com/swastiklohchab)
+[LinkedIn](https://linkedin.com/in/swastiklohchab)
